@@ -24,8 +24,8 @@ I have explored different areas of software development through projects involvi
 - 🔭 Improving my full-stack development skills.
 - 🌱 Learning advanced JavaScript, React.js, backend development, and DSA.
 - 💡 Interested in scalable applications, database management, and software architecture.
-- 🤝 Open to collaboration, internships, and software development opportunities.
-- 🎯 Long-term goal: Build innovative technology products that solve real-world problems.
+- 🤝 Open to collaboration, professional networking, and software development opportunities.
+- 🎯 Focused on becoming a skilled Software Engineer and building innovative technology products.
 
 ---
 
